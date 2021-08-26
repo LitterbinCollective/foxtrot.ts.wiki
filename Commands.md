@@ -27,3 +27,6 @@ Creates a YouTube Together invite.
 
 #### `ping`
 A ping-pong command. Returns the current ping with the REST API and gateway connection.
+
+#### `issue`/`bug`
+Gives you a link to the issues page of this repository. 
