@@ -1,0 +1,1 @@
+<img src="https://litterbin.dev/icons/litterbin-192.png" alt="litterbin.dev" width="32" height="32" style="text-align:center">
