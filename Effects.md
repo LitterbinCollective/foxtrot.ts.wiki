@@ -1,4 +1,3 @@
-# Effects
 Effects can be enabled with `effect` command (`e` for short).
 
 ## Supported effects
