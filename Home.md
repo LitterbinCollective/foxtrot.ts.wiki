@@ -1,4 +1,4 @@
-glowing-memory is an _experimental_ and non-commercial (free-to-use) audio streaming Discord bot.
+glowing-memory is an _experimental_ and free-to-use audio streaming Discord bot.
 
 _I'm sure someone else could do this better than us lol_
 
