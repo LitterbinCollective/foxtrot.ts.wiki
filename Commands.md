@@ -14,11 +14,14 @@ Adds the specified URL in the queue.
 #### `e`/`effect <effect> (-e-d|-s|-g|-l)`
 See [Effects page](https://github.com/NonagonNetwork/glowing-memory/wiki/Effects).
 
-#### `ov`/`overlay <url>`
-Overlaying command. More information coming soon™.
+#### `sfx <sfx>`
+See [Sound Effects page](https://github.com/NonagonNetwork/glowing-memory/wiki/Sound-Effects).
+
+#### `ov`/`overlay <queueId>`
+Overlaying command.
 
 #### `ga`/`google`/`googleassistant`/`assistant (-stop)`
-Google Assistant command. More information coming soon™.
+Google Assistant command.
 
 #### `ytt`/`yt`/`youtube`/`youtubetogether`/`yttogether`
 Creates a YouTube Together invite.
