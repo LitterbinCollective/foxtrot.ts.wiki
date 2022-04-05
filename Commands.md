@@ -1,4 +1,4 @@
-This page describes current list of the commands.
+This page describes current list of the commands. Message-content-based commands prefix: `~`.
 
 ## Voice Category
 
