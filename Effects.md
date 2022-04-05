@@ -27,10 +27,10 @@ You can also get the list of effects by using the effect command with no argumen
 ## Examples
 Enable reverb with reverberance set to 100%:
 ```
-mb!e reverb -e
-mb!e reverb -s reverberance=100
+~e reverb -e
+~e reverb -s reverberance=100
 
 OR
 
-mb!e reverb -e -s reverberance=100
+~e reverb -e -s reverberance=100
 ```
