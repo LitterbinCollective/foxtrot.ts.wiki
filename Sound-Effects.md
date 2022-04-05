@@ -1,7 +1,7 @@
-To play a sound effect use `mb!sfx [sfx]`.
+To play a sound effect use `~sfx [sfx]`.
 
 It's also possible to combine two or more sound effects:
-`mb!sfx [sfx1];[sfx2]`
+`~sfx [sfx1];[sfx2]`
 
 Sound effects are stored on separate repositories:
 ```js
