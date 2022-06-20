@@ -11,20 +11,29 @@ Leaves the voice channel. It does require presence in the voice channel the bot 
 #### `p`/`play <url>`
 Adds the specified URL in the queue.
 
-#### `e`/`effect <effect> (-e-d|-s|-g|-l)`
+#### `e`/`effect <command> [name/identifier] [argument]`
 See [Effects page](https://github.com/NonagonNetwork/glowing-memory/wiki/Effects).
+
+#### `c`/`curplay`/`current`
+Responds with information on what is currently playing.
+
+#### `s`/`skip`
+Skips what is currently playing.
 
 #### `sfx <sfx>`
 See [Sound Effects page](https://github.com/NonagonNetwork/glowing-memory/wiki/Sound-Effects).
 
-#### `ov`/`overlay <queueId>`
-Overlaying command.
+#### `br`/`btr`/`bitrate <value>`
+Sets bitrate. Limited to range $[16; 128]$.
 
-#### `ga`/`google`/`googleassistant`/`assistant (-stop)`
-Google Assistant command.
+#### `v`/`volume <value>`
+Sets volume. Limited to range $[0; 1]$.
 
-#### `ytt`/`yt`/`youtube`/`youtubetogether`/`yttogether`
-Creates a YouTube Together invite.
+#### ~~`ga`/`google`/`googleassistant`/`assistant (-stop)`~~
+Google Assistant module. **Not available yet.**
+
+#### ~~`tb`/`talkingben`~~
+Talking Ben module. **Not available yet.**
 
 ## Utils Category
 
