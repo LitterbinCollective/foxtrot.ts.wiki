@@ -24,10 +24,10 @@ Skips what is currently playing.
 See [Sound Effects page](https://github.com/NonagonNetwork/glowing-memory/wiki/Sound-Effects).
 
 #### `br`/`btr`/`bitrate <value>`
-Sets bitrate. Limited to range $[16; 128]$.
+Sets bitrate. Limited to range [16; 128].
 
 #### `v`/`volume <value>`
-Sets volume. Limited to range $[0; 1]$.
+Sets volume. Limited to range [0; 1].
 
 #### ~~`ga`/`google`/`googleassistant`/`assistant (-stop)`~~
 Google Assistant module. **Not available yet.**
