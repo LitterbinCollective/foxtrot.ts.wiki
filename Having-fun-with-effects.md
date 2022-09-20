@@ -15,7 +15,7 @@ remove [id]
 options [id]
     - Lists all available options in a specified effect in the stack.
 
-set [id] [option=value]
+set [id] [option] [value]
     - Sets the value for a specified option in a specified effect in the stack.
       Example: ~effect set 0 reverberance=100
 
@@ -44,5 +44,4 @@ tremolo
 
 ## Examples
 Enable reverb with reverberance set to 100%:
-
-![](https://wicopee.daydream.garden/mHyfEZ7bVi.png)
+https://user-images.githubusercontent.com/106784368/191329462-61d72cdb-0bf6-436d-a9a8-6734736400d7.mp4
