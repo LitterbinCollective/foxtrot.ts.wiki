@@ -1,4 +1,4 @@
-Effects can be enabled and modified with **effect <command> [name/identifier] [arg]
+Effects can be enabled and modified with **effect \<command\> [name/identifier] [arg]
 [arg]** command (**e** for short).
 
 ## Subcommands
