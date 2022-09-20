@@ -1,5 +1,5 @@
-Effects can be enabled and modified with `effect` command (`e` for short).
-Syntax: `effect <command> [name/identifier] [arg] [arg]`
+Effects can be enabled and modified with **effect <command> [name/identifier] [arg]
+[arg]** command (**e** for short).
 
 ## Subcommands
 #### add \<effect\>
