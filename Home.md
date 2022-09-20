@@ -1,7 +1,5 @@
-glowing-memory is an _experimental_ and free-to-use audio streaming Discord bot.
-
-_I'm sure someone else could do this better than us lol_
+catvox is an _experimental_ and free-to-use Discord voice bot.
 
 ## Helpful Links
-* [Commands](https://github.com/NonagonNetwork/glowing-memory/wiki/Commands)
-* [Effects](https://github.com/NonagonNetwork/glowing-memory/wiki/Effects)
+- [Command help](https://github.com/LitterbinCollective/catvox/wiki/Command-help)
+- [Configuring the bot for your server](https://github.com/LitterbinCollective/catvox/wiki/Configuring-the-bot-for-your-server)
