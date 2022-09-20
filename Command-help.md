@@ -50,4 +50,4 @@ See [Configuring the bot for your server](https://github.com/LitterbinCollective
 Gives you a link to this repository. 
 
 #### ut/uptime
-See for how long the bot has been running for.
+Returns with how long the bot has been running for.
