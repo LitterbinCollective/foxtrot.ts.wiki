@@ -46,8 +46,8 @@ A ping-pong command. Returns the current ping with the REST API and gateway conn
 #### settings \<command\> [key] [value]
 See [Configuring the bot for your server](https://github.com/LitterbinCollective/catvox/wiki/Configuring-the-bot-for-your-server).
 
-#### `src`/`source`
+#### src/source
 Gives you a link to this repository. 
 
-#### `ut`/`uptime`
+#### ut/uptime
 See for how long the bot has been running for.
