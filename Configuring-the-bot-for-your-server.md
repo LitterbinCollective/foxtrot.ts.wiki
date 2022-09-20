@@ -18,4 +18,4 @@ If such a key exists it replaces the value of that key with no value.
 If such a key exists it will change the value of that key.
 
 ## Example
-To change the prefix to `mb!` you can run `~settings set prefix mb!`.
+To change the prefix to `mb!` the user can run `~settings set prefix mb!`.
