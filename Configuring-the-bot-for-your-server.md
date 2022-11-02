@@ -18,5 +18,5 @@ If such a key exists it replaces the value of that key with no value.
 If such a key exists it will change the value of that key.
 
 ## Example
-To change the prefix to `mb!` run `~settings set prefix mb!` and to revert
-back to the original prefix run `~settings remove prefix`.
+To change the prefix to `mb!` run `settings set prefix mb!` and to revert
+back to the original prefix run `settings remove prefix`.
