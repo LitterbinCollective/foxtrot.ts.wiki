@@ -12,7 +12,7 @@ Leaves the voice channel. It does require presence in the voice channel the bot 
 Adds the specified URL in the queue.
 
 #### e/effect \<command\> [name/identifier] [argument] [argument]
-See [Effects page](https://github.com/NonagonNetwork/LitterbinCollective/catvox/Effects).
+See [Effects page](https://github.com/NonagonNetwork/LitterbinCollective/foxtrot/Effects).
 
 #### c/curplay/current
 Responds with information on what is currently playing.
@@ -44,7 +44,7 @@ Gives you a link to the issues page of this repository.
 A ping-pong command. Returns the current ping with the REST API and gateway connection.
 
 #### settings \<command\> [key] [value]
-See [Configuring the bot for your server](https://github.com/LitterbinCollective/catvox/wiki/Configuring-the-bot-for-your-server).
+See [Configuring the bot for your server](https://github.com/LitterbinCollective/foxtrot/wiki/Configuring-the-bot-for-your-server).
 
 #### src/source
 Gives you a link to this repository. 
