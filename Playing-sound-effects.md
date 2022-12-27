@@ -36,5 +36,5 @@ an argument.
 
 ### Examples
 `helloooo:lfopitch` - Adds LFO pitch modifier (vibrato) to the `helloooo` sound effect.<br>
-`helloooo:pitch(0.7)` - Lowers the pitch of `helloooo` sound effect to 70%.
+`helloooo:pitch(0.7)` - Lowers the pitch of `helloooo` sound effect to 70%.<br>
 `helloooo=0.5 overused thud` - Plays `helloooo` sound effect, then after 0.5 seconds overlays `overused thud`.
