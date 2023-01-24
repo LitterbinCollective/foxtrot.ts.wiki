@@ -5,6 +5,7 @@ Sound effects are stored on separate repositories:
       'PAC3-Server/chatsounds-valve-games',
       'Metastruct/garrysmod-chatsounds',
       'PAC3-Server/chatsounds',
+      'LitterbinCollective/foxtrot-chatsounds',
 ```
 
 ## Chatsounds syntax
